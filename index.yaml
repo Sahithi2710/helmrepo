@@ -1,0 +1,14 @@
+apiVersion: v1
+entries:
+  sahithi:
+  - apiVersion: v2
+    appVersion: latest
+    created: "2026-03-09T11:39:48.837421782Z"
+    description: A Helm chart for Kubernetes
+    digest: b2a1fcd3cc3261982b8d9e6d564e9fabd564d2808e76632757c635bf2c5ba43c
+    name: sahithi
+    type: application
+    urls:
+    - sahithi-0.1.0.tgz
+    version: 0.1.0
+generated: "2026-03-09T11:39:48.836683187Z"
